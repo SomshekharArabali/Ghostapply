@@ -1,0 +1,42 @@
+export const portals = [
+  {
+    id: 'linkedin',
+    name: 'LinkedIn Jobs',
+    url: 'https://www.linkedin.com/jobs/search/',
+    goal: `Navigate to LinkedIn Jobs. Search for "{role}" in "{location}". Extract all visible job cards as JSON array: [{title, company, location, job_url, posted_at, salary}]. Return up to 25 results.`,
+    interval_min: 60,
+    relevance_threshold: 60,
+  },
+  {
+    id: 'wellfound',
+    name: 'Wellfound',
+    url: 'https://wellfound.com/jobs',
+    goal: `Go to Wellfound jobs. Search "{role}". Extract all job listings as JSON array: [{title, company, location, job_url, salary, posted_at}]. Return up to 20 results.`,
+    interval_min: 90,
+    relevance_threshold: 60,
+  },
+  {
+    id: 'naukri',
+    name: 'Naukri',
+    url: 'https://www.naukri.com/',
+    goal: `Search Naukri for "{role}" jobs in "{location}". Extract job listings from results page as JSON array: [{title, company, location, job_url, salary, posted_at, description_snippet}]. Return up to 20.`,
+    interval_min: 60,
+    relevance_threshold: 60,
+  },
+  {
+    id: 'internshala',
+    name: 'Internshala',
+    url: 'https://internshala.com/jobs/',
+    goal: `Browse Internshala jobs. Search "{role}". Extract listings as JSON array: [{title, company, location, job_url, salary, posted_at}]. Return up to 20 results.`,
+    interval_min: 120,
+    relevance_threshold: 50,
+  },
+  {
+    id: 'ycjobs',
+    name: 'YC Jobs',
+    url: 'https://www.ycombinator.com/jobs',
+    goal: `Go to YC jobs board. Find jobs matching "{role}". Extract listings as JSON: [{title, company, location, job_url, salary, posted_at}]. Return up to 20.`,
+    interval_min: 120,
+    relevance_threshold: 60,
+  },
+]
